@@ -13,7 +13,7 @@ Add this to your `pubspec.yaml`:
 
 ```yaml
 dependencies:
-  apiverve_animallookup: ^1.2.7
+  apiverve_animallookup: ^1.2.8
 ```
 
 Then run:
@@ -58,6 +58,7 @@ void main() async {
     "count": 3,
     "animals": [
       {
+        "id": "an_661dpydt",
         "commonName": "Lion",
         "scientificName": "Panthera leo",
         "otherNames": [
@@ -99,10 +100,10 @@ void main() async {
           "maxYears": 28,
           "recordedIn": "captivity",
           "dataQuality": "acceptable"
-        },
-        "wikidataId": "Q140"
+        }
       },
       {
+        "id": "an_7sf6k3uh",
         "commonName": "California sea lion",
         "scientificName": "Zalophus californianus",
         "otherNames": [],
@@ -141,10 +142,10 @@ void main() async {
           "maxYears": 35.7,
           "recordedIn": "captivity",
           "dataQuality": "high"
-        },
-        "wikidataId": "Q379732"
+        }
       },
       {
+        "id": "an_aerojsj6",
         "commonName": "Southern sea lion",
         "scientificName": "Otaria flavescens",
         "otherNames": [
@@ -185,8 +186,7 @@ void main() async {
           "maxYears": 29,
           "recordedIn": "captivity",
           "dataQuality": "acceptable"
-        },
-        "wikidataId": "Q333649"
+        }
       }
     ]
   }

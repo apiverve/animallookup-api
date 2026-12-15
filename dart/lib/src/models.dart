@@ -77,6 +77,7 @@ class AnimallookupData {
 }
 
 class AnimallookupDataAnimalsItem {
+  String? id;
   String? commonName;
   String? scientificName;
   List<String>? otherNames;
@@ -85,9 +86,9 @@ class AnimallookupDataAnimalsItem {
   String? conservationCode;
   AnimallookupDataAnimalsItemTraits? traits;
   AnimallookupDataAnimalsItemLifespan? lifespan;
-  String? wikidataId;
 
   AnimallookupDataAnimalsItem({
+    this.id,
     this.commonName,
     this.scientificName,
     this.otherNames,
@@ -96,10 +97,10 @@ class AnimallookupDataAnimalsItem {
     this.conservationCode,
     this.traits,
     this.lifespan,
-    this.wikidataId,
   });
 
   factory AnimallookupDataAnimalsItem.fromJson(Map<String, dynamic> json) => AnimallookupDataAnimalsItem(
+      id: json['id'],
       commonName: json['commonName'],
       scientificName: json['scientificName'],
       otherNames: (json['otherNames'] as List?)?.cast<String>(),
@@ -108,7 +109,6 @@ class AnimallookupDataAnimalsItem {
       conservationCode: json['conservationCode'],
       traits: json['traits'] != null ? AnimallookupDataAnimalsItemTraits.fromJson(json['traits']) : null,
       lifespan: json['lifespan'] != null ? AnimallookupDataAnimalsItemLifespan.fromJson(json['lifespan']) : null,
-      wikidataId: json['wikidataId'],
     );
 }
 
