@@ -47,6 +47,9 @@ namespace APIVerve.API.AnimalLookup
 
     public partial class Animal
     {
+        [JsonProperty("id")]
+        public string Id { get; set; }
+
         [JsonProperty("commonName")]
         public string CommonName { get; set; }
 
@@ -70,9 +73,6 @@ namespace APIVerve.API.AnimalLookup
 
         [JsonProperty("lifespan")]
         public Lifespan Lifespan { get; set; }
-
-        [JsonProperty("wikidataId")]
-        public string WikidataId { get; set; }
     }
 
     public partial class Lifespan
