@@ -81,6 +81,7 @@ client = APIVerve::Animallookup::Client.new(
     "count": 3,
     "animals": [
       {
+        "id": "an_661dpydt",
         "commonName": "Lion",
         "scientificName": "Panthera leo",
         "otherNames": [
@@ -122,10 +123,10 @@ client = APIVerve::Animallookup::Client.new(
           "maxYears": 28,
           "recordedIn": "captivity",
           "dataQuality": "acceptable"
-        },
-        "wikidataId": "Q140"
+        }
       },
       {
+        "id": "an_7sf6k3uh",
         "commonName": "California sea lion",
         "scientificName": "Zalophus californianus",
         "otherNames": [],
@@ -164,10 +165,10 @@ client = APIVerve::Animallookup::Client.new(
           "maxYears": 35.7,
           "recordedIn": "captivity",
           "dataQuality": "high"
-        },
-        "wikidataId": "Q379732"
+        }
       },
       {
+        "id": "an_aerojsj6",
         "commonName": "Southern sea lion",
         "scientificName": "Otaria flavescens",
         "otherNames": [
@@ -208,8 +209,7 @@ client = APIVerve::Animallookup::Client.new(
           "maxYears": 29,
           "recordedIn": "captivity",
           "dataQuality": "acceptable"
-        },
-        "wikidataId": "Q333649"
+        }
       }
     ]
   }
