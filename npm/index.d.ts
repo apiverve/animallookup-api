@@ -32,6 +32,7 @@ declare module '@apiverve/animallookup' {
   }
   
   interface Animal {
+      id:                 null | string;
       commonName:         null | string;
       scientificName:     null | string;
       otherNames:         (null | string)[];
@@ -40,7 +41,6 @@ declare module '@apiverve/animallookup' {
       conservationCode:   null | string;
       traits:             Traits;
       lifespan:           Lifespan;
-      wikidataID:         null | string;
   }
   
   interface Lifespan {
