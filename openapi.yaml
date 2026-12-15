@@ -67,7 +67,8 @@ paths:
                   totalMatches: 28
                   count: 3
                   animals:
-                    - commonName: Lion
+                    - id: an_661dpydt
+                      commonName: Lion
                       scientificName: Panthera leo
                       otherNames:
                         - African Lion
@@ -105,8 +106,8 @@ paths:
                         maxYears: 28
                         recordedIn: captivity
                         dataQuality: acceptable
-                      wikidataId: Q140
-                    - commonName: California sea lion
+                    - id: an_7sf6k3uh
+                      commonName: California sea lion
                       scientificName: Zalophus californianus
                       otherNames: []
                       taxonomy:
@@ -142,8 +143,8 @@ paths:
                         maxYears: 35.7
                         recordedIn: captivity
                         dataQuality: high
-                      wikidataId: Q379732
-                    - commonName: Southern sea lion
+                    - id: an_aerojsj6
+                      commonName: Southern sea lion
                       scientificName: Otaria flavescens
                       otherNames:
                         - South American sea lion
@@ -180,7 +181,6 @@ paths:
                         maxYears: 29
                         recordedIn: captivity
                         dataQuality: acceptable
-                      wikidataId: Q333649
         '401':
           description: Your request was not authorized, or your API Key was invalid
         '404':
